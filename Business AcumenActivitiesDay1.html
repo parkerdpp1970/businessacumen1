@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT Business Idea Workshop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        .prompt-box { background-color: #f1f5f9; border-left: 4px solid #3b82f6; }
+        .checkbox-custom:checked + label { color: #3b82f6; font-weight: 600; }
+        .scroll-custom::-webkit-scrollbar { width: 6px; }
+        .scroll-custom::-webkit-scrollbar-track { background: #f1f5f9; }
+        .scroll-custom::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        .structure-card { border-top: 4px solid #3b82f6; }
+        .notebook-card { border-left: 4px solid #f59e0b; background-color: #fffbeb; }
+    </style>
+</head>
+<body class="pb-20">
+
+    <!-- Header -->
+    <header class="bg-slate-900 text-white py-12 px-6 text-center mb-10">
+        <h1 class="text-4xl font-bold mb-4">🧠 Business Idea Development</h1>
+        <p class="text-slate-400 max-w-2xl mx-auto">Use this interactive guide to build your brand, define your audience, and master AI as your personal business mentor.</p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 space-y-12">
+
+        <!-- SECTION 0: AI GUIDE -->
+        <section id="ai-guide" class="bg-white rounded-2xl shadow-sm p-8 border border-slate-200">
+            <div class="flex items-center gap-3 mb-6">
+                <span class="bg-amber-100 p-2 rounded-lg">⚡</span>
+                <h2 class="text-2xl font-bold text-slate-800">Student Guide: How to Talk to AI</h2>
+            </div>
+            
+            <p class="text-slate-600 mb-8 italic text-sm">Treat AI as a "Junior Assistant". It only knows what you tell it!</p>
+
+            <!-- Prompt Structure Framework -->
+            <div class="mb-10">
+                <h3 class="text-sm font-bold text-slate-400 uppercase tracking-widest mb-6">The Anatomy of a Perfect Prompt</h3>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                    <div class="bg-blue-50 p-4 rounded-xl border border-blue-100 structure-card">
+                        <div class="text-blue-600 font-bold text-xs mb-1 uppercase">1. Role</div>
+                        <p class="text-sm font-semibold text-slate-800">"Act as a Fitness Marketing Expert..."</p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-xl border border-purple-100 structure-card border-t-purple-500">
+                        <div class="text-purple-600 font-bold text-xs mb-1 uppercase">2. Context</div>
+                        <p class="text-sm font-semibold text-slate-800">"...for a PT business targeting busy mums."</p>
+                    </div>
+                    <div class="bg-amber-50 p-4 rounded-xl border border-amber-100 structure-card border-t-amber-500">
+                        <div class="text-amber-600 font-bold text-xs mb-1 uppercase">3. Task</div>
+                        <p class="text-sm font-semibold text-slate-800">"...write a 30-second elevator pitch..."</p>
+                    </div>
+                    <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-100 structure-card border-t-emerald-500">
+                        <div class="text-emerald-600 font-bold text-xs mb-1 uppercase">4. Constraints</div>
+                        <p class="text-sm font-semibold text-slate-800">"...use a supportive tone and UK English."</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-4 mb-8">
+                <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 text-center">
+                    <div class="font-bold text-slate-800 mb-1">Be Specific</div>
+                    <p class="text-xs text-slate-500">Don't say "Write a plan." Say "Write a 3-step HIIT programme for a busy mum."</p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 text-center">
+                    <div class="font-bold text-slate-800 mb-1">Give Context</div>
+                    <p class="text-xs text-slate-500">Tell the AI exactly who YOU are and what your goals are first.</p>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 text-center">
+                    <div class="font-bold text-slate-800 mb-1">Don't Settle</div>
+                    <p class="text-xs text-slate-500">The first answer is rarely the best. Ask for changes or refinements.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVITY 1: LEGAL STRUCTURE -->
+        <section id="activity-1" class="bg-white rounded-2xl shadow-sm p-8 border border-slate-200 border-l-8 border-l-amber-500">
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="bg-amber-100 p-2 rounded-lg">⚖️</span>
+                    <h2 class="text-2xl font-bold text-slate-800">Activity 1: Legal Structure & Research</h2>
+                </div>
+                <span class="text-xs font-bold bg-amber-50 text-amber-600 px-3 py-1 rounded-full uppercase">Goal: Choose Business Type</span>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="bg-slate-100 w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">A</span>
+                    Research with NotebookLM
+                </h3>
+                <p class="text-slate-600 mb-4 text-sm">Before starting your brand, you must decide how your business is legally structured in the UK. We will use <strong>NotebookLM</strong> to weigh up your options.</p>
+                
+                <div class="notebook-card p-6 rounded-xl space-y-4">
+                    <h4 class="font-semibold text-amber-900 flex items-center gap-2">
+                        <span>📝</span> Your Notebook Task:
+                    </h4>
+                    <ol class="text-sm text-amber-800 list-decimal ml-5 space-y-2">
+                        <li>Log in to your <strong>NotebookLM</strong> account.</li>
+                        <li>Create a new Notebook titled: <strong>"PT Business Structure"</strong>.</li>
+                        <li>Import sources regarding <strong>UK Sole Trader vs Limited Company</strong>.</li>
+                        <li>Use the chat panel to ask: <em>"What are the top 5 benefits and top 3 risks of being a Sole Trader versus a Limited Company for a new Personal Trainer in the UK?"</em></li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="bg-slate-100 w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">B</span>
+                    Create Your Infographic
+                </h3>
+                <div class="prompt-box p-6 rounded-xl relative border-amber-200">
+                    <div class="text-xs font-bold text-amber-600 uppercase mb-2">Ask NotebookLM to prepare your data:</div>
+                    <code id="infographic-data" class="block text-sm text-slate-700 whitespace-pre-wrap">"Summarise my research into a clear structure for an infographic. 
+Break it down into: 
+1. Legal Definition 
+2. Comparison of Tax and Liability 
+3. One 'Pro' and one 'Con' for each. 
+Keep the language simple and direct."</code>
+                    <button onclick="copyPrompt('infographic-data')" class="mt-4 bg-white text-slate-800 border border-slate-200 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">Copy to Clipboard</button>
+                </div>
+            </div>
+
+            <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-xl flex items-start gap-4">
+                <div class="text-2xl">📌</div>
+                <div>
+                    <h4 class="font-bold text-amber-900">Padlet Mission</h4>
+                    <p class="text-sm text-amber-800">Download your finished infographic. Create a card on Padlet titled <strong>"MY BUSINESS STRUCTURE"</strong> and upload your file.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVITY 2: NICHE -->
+        <section id="activity-2" class="bg-white rounded-2xl shadow-sm p-8 border border-slate-200">
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="bg-blue-100 p-2 rounded-lg">🎯</span>
+                    <h2 class="text-2xl font-bold text-slate-800">Activity 2: Finding Your Niche</h2>
+                </div>
+                <span class="text-xs font-bold bg-blue-50 text-blue-600 px-3 py-1 rounded-full uppercase">Goal: Define "Who"</span>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="bg-slate-100 w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">A</span>
+                    The "You" Checklist
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Column 1: Training Style -->
+                    <div>
+                        <h4 class="text-sm font-semibold text-slate-500 mb-3 uppercase tracking-wider">1. Training Style</h4>
+                        <div class="space-y-2 max-h-56 overflow-y-auto pr-2 scroll-custom" id="style-group">
+                            <div class="flex items-center"><input type="radio" name="style" id="s1" value="Bodybuilding/Physique" class="checkbox-custom mr-2"><label for="s1" class="text-sm cursor-pointer">Bodybuilding/Physique</label></div>
+                            <div class="flex items-center"><input type="radio" name="style" id="s6" value="Aesthetics & Visual Goals" class="checkbox-custom mr-2"><label for="s6" class="text-sm cursor-pointer">Aesthetics</label></div>
+                            <div class="flex items-center"><input type="radio" name="style" id="s2" value="Strength/Powerlifting" class="checkbox-custom mr-2"><label for="s2" class="text-sm cursor-pointer">Strength/Power</label></div>
+                            <div class="flex items-center"><input type="radio" name="style" id="s7" value="Calisthenics & Bodyweight" class="checkbox-custom mr-2"><label for="s7" class="text-sm cursor-pointer">Calisthenics</label></div>
+                            <div class="flex items-center"><input type="radio" name="style" id="s3" value="HIIT & Circuits" class="checkbox-custom mr-2"><label for="s3" class="text-sm cursor-pointer">HIIT/Circuits</label></div>
+                            <div class="flex items-center"><input type="radio" name="style" id="s4" value="Weight Loss" class="checkbox-custom mr-2"><label for="s4" class="text-sm cursor-pointer">Weight Loss</label></div>
+                            <div class="flex items-center"><input type="radio" name="style" id="s5" value="Functional & Mobility" class="checkbox-custom mr-2"><label for="s5" class="text-sm cursor-pointer">Functional/Mobility</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Target Clients -->
+                    <div>
+                        <h4 class="text-sm font-semibold text-slate-500 mb-3 uppercase tracking-wider">2. Target Clients</h4>
+                        <div class="space-y-2 max-h-56 overflow-y-auto pr-2 scroll-custom" id="client-group">
+                            <div class="flex items-center"><input type="radio" name="client" id="c1" value="Complete Beginners" class="checkbox-custom mr-2"><label for="c1" class="text-sm cursor-pointer">Beginners</label></div>
+                            <div class="flex items-center"><input type="radio" name="client" id="c10" value="Pre and postnatal women" class="checkbox-custom mr-2"><label for="c10" class="text-sm cursor-pointer">Pre/Postnatal</label></div>
+                            <div class="flex items-center"><input type="radio" name="client" id="c11" value="Menopausal women" class="checkbox-custom mr-2"><label for="c11" class="text-sm cursor-pointer">Menopause Focus</label></div>
+                            <div class="flex items-center"><input type="radio" name="client" id="c12" value="Overweight individuals" class="checkbox-custom mr-2"><label for="c12" class="text-sm cursor-pointer">Weight Loss Groups</label></div>
+                            <div class="flex items-center"><input type="radio" name="client" id="c13" value="Habit Change / Behavioural issues" class="checkbox-custom mr-2"><label for="c13" class="text-sm cursor-pointer">Behavioural Focus</label></div>
+                            <div class="flex items-center"><input type="radio" name="client" id="c9" value="Exercise Referral (GP Referral)" class="checkbox-custom mr-2"><label for="c9" class="text-sm cursor-pointer">Exercise Referral</label></div>
+                            <div class="flex items-center"><input type="radio" name="client" id="c8" value="Young Athletes/Adolescents" class="checkbox-custom mr-2"><label for="c8" class="text-sm cursor-pointer">Adolescents</label></div>
+                            <div class="flex items-center"><input type="radio" name="client" id="c5" value="Performance Athletes (Athletic Development)" class="checkbox-custom mr-2"><label for="c5" class="text-sm cursor-pointer">Athletic Development</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Background -->
+                    <div>
+                        <h4 class="text-sm font-semibold text-slate-500 mb-3 uppercase tracking-wider">3. Background</h4>
+                        <div class="space-y-2 max-h-56 overflow-y-auto pr-2 scroll-custom" id="background-group">
+                            <div class="flex items-center"><input type="radio" name="back" id="b7" value="Personal Weight Loss Journey" class="checkbox-custom mr-2"><label for="b7" class="text-sm cursor-pointer">Weight Loss Journey</label></div>
+                            <div class="flex items-center"><input type="radio" name="back" id="b8" value="Parenting Experience" class="checkbox-custom mr-2"><label for="b8" class="text-sm cursor-pointer">Parenting Experience</label></div>
+                            <div class="flex items-center"><input type="radio" name="back" id="b5" value="Sporting Achievements" class="checkbox-custom mr-2"><label for="b5" class="text-sm cursor-pointer">Sporting Achievements</label></div>
+                            <div class="flex items-center"><input type="radio" name="back" id="b6" value="Aesthetics/Physique Success" class="checkbox-custom mr-2"><label for="b6" class="text-sm cursor-pointer">Aesthetics Success</label></div>
+                            <div class="flex items-center"><input type="radio" name="back" id="b1" value="Injury Recovery" class="checkbox-custom mr-2"><label for="b1" class="text-sm cursor-pointer">Injury Recovery</label></div>
+                            <div class="flex items-center"><input type="radio" name="back" id="b2" value="Academic/Science degree" class="checkbox-custom mr-2"><label for="b2" class="text-sm cursor-pointer">Academic Degree</label></div>
+                            <div class="flex items-center"><input type="radio" name="back" id="b3" value="Corporate/Professional career" class="checkbox-custom mr-2"><label for="b3" class="text-sm cursor-pointer">Corporate/Pro</label></div>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Personal Style -->
+                    <div>
+                        <h4 class="text-sm font-semibold text-slate-500 mb-3 uppercase tracking-wider">4. Personal Style</h4>
+                        <div class="space-y-2 max-h-56 overflow-y-auto pr-2 scroll-custom" id="style-traits-group">
+                            <div class="flex items-center"><input type="checkbox" name="trait" id="t1" value="Direct & High-Accountability" class="checkbox-custom mr-2"><label for="t1" class="text-sm cursor-pointer">Direct / "Tough Love"</label></div>
+                            <div class="flex items-center"><input type="checkbox" name="trait" id="t2" value="Empathetic & Supportive" class="checkbox-custom mr-2"><label for="t2" class="text-sm cursor-pointer">Empathy / Support</label></div>
+                            <div class="flex items-center"><input type="checkbox" name="trait" id="t3" value="Patient & Educational" class="checkbox-custom mr-2"><label for="t3" class="text-sm cursor-pointer">Patience / Teaching</label></div>
+                            <div class="flex items-center"><input type="checkbox" name="trait" id="t4" value="Analytical & Data-Driven" class="checkbox-custom mr-2"><label for="t4" class="text-sm cursor-pointer">Analytical / Science</label></div>
+                            <div class="flex items-center"><input type="checkbox" name="trait" id="t5" value="High-Energy & Motivational" class="checkbox-custom mr-2"><label for="t5" class="text-sm cursor-pointer">High-Energy</label></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Part B -->
+            <div class="mb-8">
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="bg-slate-100 w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">B</span>
+                    The AI Partner
+                </h3>
+                <div class="prompt-box p-6 rounded-xl relative">
+                    <div class="text-xs font-bold text-blue-600 uppercase mb-2">Copy & Paste this Prompt:</div>
+                    <code id="niche-prompt" class="block text-sm text-slate-700 whitespace-pre-wrap">I am a Personal Training student identifying my business niche.
+Here is my profile:
+- I love training: [Select above]
+- I prefer working with: [Select above]
+- My unique background is: [Select above]
+- My coaching style/personality: [Select above]
+
+Based on this, suggest 3 specific niches I could target. For each one, explain why it fits both my technical background and my personal character traits.</code>
+                    <button onclick="copyPrompt('niche-prompt')" class="mt-4 bg-white text-slate-800 border border-slate-200 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">Copy to Clipboard</button>
+                </div>
+            </div>
+            
+            <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl flex items-start gap-4">
+                <div class="text-2xl">📌</div>
+                <div>
+                    <h4 class="font-bold text-blue-900">Padlet Mission</h4>
+                    <p class="text-sm text-blue-800">Pick the ONE niche suggestion that excites you most. Create a card on Padlet titled <strong>"MY NICHE"</strong> and paste the description there.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVITY 2.1: DRILLING DOWN -->
+        <section id="activity-2-1" class="bg-white rounded-2xl shadow-sm p-8 border border-slate-200 border-l-8 border-l-emerald-500">
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="bg-emerald-100 p-2 rounded-lg">🚀</span>
+                    <h2 class="text-2xl font-bold text-slate-800">Activity 2.1: Drilling Down & Service Design</h2>
+                </div>
+                <span class="text-xs font-bold bg-emerald-50 text-emerald-600 px-3 py-1 rounded-full uppercase">Expansion: The Niche within a Niche</span>
+            </div>
+
+            <div class="mb-10">
+                <h3 class="font-bold text-slate-800 mb-2 flex items-center gap-2">
+                    <span class="bg-emerald-100 w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">A</span>
+                    Discovering Your Sub-Niche
+                </h3>
+                <div class="prompt-box p-6 rounded-xl relative border-emerald-200 bg-emerald-50/30">
+                    <div class="text-xs font-bold text-emerald-600 uppercase mb-2">Copy & Paste this Prompt:</div>
+                    <code id="subniche-prompt" class="block text-sm text-slate-700 whitespace-pre-wrap">I have chosen the [Insert Your Niche] niche. 
+Act as a Business Strategist. 
+
+Help me find my "Niche within a Niche." Identify 4 specific sub-groups within this category.
+For each sub-group:
+1. Identify one specific "Pain Point" (a problem they are desperate to solve).
+2. Explain why a "General" PT might struggle to help them as well as a specialist could.</code>
+                    <button onclick="copyPrompt('subniche-prompt')" class="mt-4 bg-white text-slate-800 border border-emerald-200 px-4 py-2 rounded-lg text-sm font-medium hover:bg-emerald-50 transition-colors">Copy to Clipboard</button>
+                </div>
+            </div>
+
+            <div class="bg-emerald-50 border-l-4 border-emerald-500 p-4 rounded-r-xl flex items-start gap-4">
+                <div class="text-2xl">📌</div>
+                <div>
+                    <h4 class="font-bold text-emerald-900">Padlet Mission</h4>
+                    <p class="text-sm text-emerald-800">Identify your **Specific Sub-Niche**. Create a card on Padlet titled <strong>"MY SUB-NICHE & OFFER"</strong>. Briefly explain how this offer solves your sub-niche's #1 pain point.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVITY 2.2: BUSINESS NAMING -->
+        <section id="activity-2-2" class="bg-white rounded-2xl shadow-sm p-8 border border-slate-200 border-l-8 border-l-indigo-500">
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="bg-indigo-100 p-2 rounded-lg">🏷️</span>
+                    <h2 class="text-2xl font-bold text-slate-800">Activity 2.2: Business Naming</h2>
+                </div>
+                <span class="text-xs font-bold bg-indigo-50 text-indigo-600 px-3 py-1 rounded-full uppercase">Goal: Create Your Brand Identity</span>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="bg-slate-100 w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">A</span>
+                    Brainstorming with AI
+                </h3>
+                <div class="prompt-box p-6 rounded-xl relative border-indigo-200 bg-indigo-50/30">
+                    <div class="text-xs font-bold text-indigo-600 uppercase mb-2">Copy & Paste this Prompt:</div>
+                    <code id="naming-prompt" class="block text-sm text-slate-700 whitespace-pre-wrap">I have identifies my niche as [Paste Niche] and my specific sub-niche as [Paste Sub-Niche]. 
+Act as a Creative Brand Consultant. 
+
+Suggest 10 unique business names for my Personal Training brand. 
+Break them down by style (Descriptive, Playful, Bold, Modern).
+
+Make sure they sound natural for the UK market. For each name, briefly explain why it appeals to my target audience.</code>
+                    <button onclick="copyPrompt('naming-prompt')" class="mt-4 bg-white text-slate-800 border border-indigo-200 px-4 py-2 rounded-lg text-sm font-medium hover:bg-indigo-50 transition-colors">Copy to Clipboard</button>
+                </div>
+            </div>
+
+            <div class="mb-8 p-5 bg-slate-50 rounded-xl border border-dashed border-slate-300">
+                <h3 class="font-bold text-slate-800 mb-2 text-sm uppercase">💡 Pro Tip: The Availability Check</h3>
+                <p class="text-xs text-slate-600 mb-2">Check if your preferred domain name is available for registration.</p>
+                <a href="https://www.names.co.uk/domain-names" target="_blank" class="text-xs font-bold text-indigo-600 hover:text-indigo-800 flex items-center gap-1">
+                    Check Domain Availability at names.co.uk 🔗
+                </a>
+            </div>
+
+            <div class="bg-indigo-50 border-l-4 border-indigo-500 p-4 rounded-r-xl flex items-start gap-4">
+                <div class="text-2xl">📌</div>
+                <div>
+                    <h4 class="font-bold text-indigo-900">Padlet Mission</h4>
+                    <p class="text-sm text-indigo-800">Pick your favourite name. Create a card on Padlet under <strong>'Information'</strong> titled: <strong>"MY BUSINESS NAME"</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVITY 3: USP vs UVP RESEARCH -->
+        <section id="activity-3" class="bg-white rounded-2xl shadow-sm p-8 border border-slate-200 border-l-8 border-l-purple-500">
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="bg-purple-100 p-2 rounded-lg">🔍</span>
+                    <h2 class="text-2xl font-bold text-slate-800">Activity 3: USP vs UVP Research</h2>
+                </div>
+                <span class="text-xs font-bold bg-purple-50 text-purple-600 px-3 py-1 rounded-full uppercase">Goal: Understand the Difference</span>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="bg-slate-100 w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">A</span>
+                    Research with NotebookLM
+                </h3>
+                <p class="text-slate-600 mb-4 text-sm">Before building your USP and UVP, you must understand the difference. Let's research why they both matter.</p>
+                
+                <div class="notebook-card p-6 rounded-xl space-y-4">
+                    <h4 class="font-semibold text-amber-900 flex items-center gap-2">
+                        <span>📝</span> Your Notebook Task:
+                    </h4>
+                    <ol class="text-sm text-amber-800 list-decimal ml-5 space-y-2">
+                        <li>Log in to your <strong>NotebookLM</strong> account.</li>
+                        <li>Create a new Notebook titled: <strong>"USP vs UVP"</strong>.</li>
+                        <li>Import sources regarding the difference between Features (USP) and Benefits (UVP).</li>
+                        <li>Use the chat panel to ask: <em>"Explain the fundamental difference between a USP and a UVP in the fitness industry. Why is having both essential for a successful PT business?"</em></li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="bg-slate-100 w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">B</span>
+                    Create Your Infographic
+                </h3>
+                <div class="prompt-box p-6 rounded-xl relative border-purple-200 bg-purple-50/30">
+                    <div class="text-xs font-bold text-purple-600 uppercase mb-2">Ask NotebookLM for visual data:</div>
+                    <code id="uvp-infographic-data" class="block text-sm text-slate-700 whitespace-pre-wrap">"Help me structure an infographic titled 'USP vs UVP: The PT Guide'. 
+Give me:
+1. A 10-word definition for USP (Features).
+2. A 10-word definition for UVP (Benefits).
+3. A simple comparison example for a PT business.
+4. Three reasons why the UVP is often more powerful for client sales."</code>
+                    <button onclick="copyPrompt('uvp-infographic-data')" class="mt-4 bg-white text-slate-800 border border-purple-200 px-4 py-2 rounded-lg text-sm font-medium hover:bg-purple-50 transition-colors">Copy to Clipboard</button>
+                </div>
+            </div>
+
+            <div class="bg-purple-50 border-l-4 border-purple-500 p-4 rounded-r-xl flex items-start gap-4">
+                <div class="text-2xl">📌</div>
+                <div>
+                    <h4 class="font-bold text-purple-900">Padlet Mission</h4>
+                    <p class="text-sm text-purple-800">Download your infographic. Create a card on Padlet titled <strong>"USP vs UVP GUIDE"</strong> and upload your file.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVITY 3.1: DEVELOPING USP & UVP -->
+        <section id="activity-3-1" class="bg-white rounded-2xl shadow-sm p-8 border border-slate-200">
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="bg-indigo-100 p-2 rounded-lg">💎</span>
+                    <h2 class="text-2xl font-bold text-slate-800">Activity 3.1: Developing Your USP & UVP</h2>
+                </div>
+                <span class="text-xs font-bold bg-indigo-50 text-indigo-600 px-3 py-1 rounded-full uppercase">Goal: Define "Why You"</span>
+            </div>
+
+            <div class="mb-8">
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="bg-slate-100 w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">A</span>
+                    Developing the Concept
+                </h3>
+                <div class="prompt-box p-6 rounded-xl relative border-indigo-200">
+                    <div class="text-xs font-bold text-purple-600 uppercase mb-2">Copy & Paste this Prompt:</div>
+                    <code id="usp-prompt" class="block text-sm text-slate-700 whitespace-pre-wrap">I have decided to target my chosen sub-niche. Please act as a business mentor and help me define my USP and UVP.
+
+USP Options: Give me 3 ideas for a Unique Selling Proposition.
+UVP Options: Give me 3 ideas for a Value Proposition.
+
+Keep the examples short and punchy.</code>
+                    <button onclick="copyPrompt('usp-prompt')" class="mt-4 bg-white text-slate-800 border border-slate-200 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">Copy to Clipboard</button>
+                </div>
+            </div>
+
+            <div class="bg-indigo-50 border-l-4 border-indigo-500 p-4 rounded-r-xl flex items-start gap-4">
+                <div class="text-2xl">📌</div>
+                <div>
+                    <h4 class="font-bold text-indigo-900">Padlet Mission</h4>
+                    <p class="text-sm text-indigo-800">Create a card titled <strong>"MY USP & UVP"</strong>. Paste your final one-sentence USP and your final UVP.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVITY 4: ELEVATOR PITCH -->
+        <section id="activity-4" class="bg-white rounded-2xl shadow-sm p-8 border border-slate-200 border-l-8 border-l-rose-500">
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="bg-rose-100 p-2 rounded-lg">📢</span>
+                    <h2 class="text-2xl font-bold text-slate-800">Activity 4: The 30-Second Elevator Pitch</h2>
+                </div>
+                <span class="text-xs font-bold bg-rose-50 text-rose-600 px-3 py-1 rounded-full uppercase">Goal: Master Your Message</span>
+            </div>
+
+            <p class="text-slate-600 mb-8 text-sm">An elevator pitch is a brief, persuasive speech that you use to spark interest in what your business does. It should last no longer than a short lift ride (30 seconds).</p>
+
+            <!-- Fun Inspiration -->
+            <div class="mb-10 p-4 bg-amber-50 rounded-xl border border-amber-200 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                    <span class="text-2xl">🎵</span>
+                    <div>
+                        <h4 class="font-bold text-amber-900 text-sm">Need some "Elevating" Inspiration?</h4>
+                        <p class="text-xs text-amber-800">Listen to some upbeat music to get your creative juices flowing while you write!</p>
+                    </div>
+                </div>
+                <a href="https://youtu.be/xNjyG8S4_kI?si=hWNUT0LJjJjg-9dJ" target="_blank" class="bg-white text-amber-900 border border-amber-200 px-4 py-2 rounded-lg text-xs font-bold hover:bg-amber-100 transition-colors whitespace-nowrap">
+                    Play Music 🔗
+                </a>
+            </div>
+
+            <!-- Part A: The Framework -->
+            <div class="mb-10">
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="bg-rose-100 w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">A</span>
+                    The 4-Step Pitch Formula
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-center">
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                        <div class="font-bold text-rose-600 text-xs uppercase mb-1">1. The Hook</div>
+                        <p class="text-xs text-slate-600">Start with a question or a surprising fact about your niche's biggest problem.</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                        <div class="font-bold text-rose-600 text-xs uppercase mb-1">2. The Niche</div>
+                        <p class="text-xs text-slate-600">Clearly state exactly who you help (your specific sub-niche).</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                        <div class="font-bold text-rose-600 text-xs uppercase mb-1">3. The Solution</div>
+                        <p class="text-xs text-slate-600">Explain your UVP—how the client's life improves after working with you.</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                        <div class="font-bold text-rose-600 text-xs uppercase mb-1">4. The Call to Action</div>
+                        <p class="text-xs text-slate-600">Give them a simple next step (e.g., "Let's grab a coffee").</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Part B: The Script Writer -->
+            <div class="mb-10">
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="bg-rose-100 w-6 h-6 rounded-full inline-flex items-center justify-center text-xs">B</span>
+                    The Script Writer
+                </h3>
+                <div class="prompt-box p-6 rounded-xl relative border-rose-200">
+                    <div class="text-xs font-bold text-rose-600 uppercase mb-2">Copy & Paste this Prompt:</div>
+                    <code id="pitch-prompt" class="block text-sm text-slate-700 whitespace-pre-wrap">I need to write an elevator pitch using the Hook-Niche-Solution-CTA formula. 
+
+My details:
+Sub-Niche: [Paste your sub-niche]
+USP (Feature): [Paste your USP]
+UVP (Emotional Benefit): [Paste your UVP]
+
+Please write 3 versions of a 30-second pitch for me:
+1. The 'Social' Version: Casual for chatting to a friend of a friend.
+2. The 'Pro' Version: Business-style for formal networking.
+3. The 'Instagram' Bio: Short and punchy (under 150 characters).
+
+Ensure they sound human, supportive, and use UK English.</code>
+                    <button onclick="copyPrompt('pitch-prompt')" class="mt-4 bg-white text-slate-800 border border-slate-200 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">Copy to Clipboard</button>
+                </div>
+            </div>
+
+            <!-- Part C: The Challenge -->
+            <div class="mb-10 bg-rose-50 p-6 rounded-xl border border-rose-100">
+                <h3 class="font-bold text-rose-900 mb-3 flex items-center gap-2">
+                    <span class="text-xl">⏱️</span>
+                    The 30-Second Cringe Challenge
+                </h3>
+                <p class="text-sm text-rose-800 mb-4 font-semibold">It's time to take your script off the screen and into the real world.</p>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-4">
+                    <div class="space-y-3">
+                        <h4 class="text-xs font-bold uppercase text-rose-700 tracking-wider">Step 1: Record & Review</h4>
+                        <ul class="text-sm text-rose-800 list-disc ml-5 space-y-1">
+                            <li>Open your <strong>Personal Padlet</strong>.</li>
+                            <li>Use the 'Plus' icon and select the <strong>Video/Audio recorder</strong>.</li>
+                            <li>Record yourself delivering your 'Social' version.</li>
+                            <li>Watch it back. Does it sound natural? Is it under 30 seconds?</li>
+                        </ul>
+                    </div>
+                    <div class="space-y-3">
+                        <h4 class="text-xs font-bold uppercase text-rose-700 tracking-wider">Step 2: The Peer Challenge</h4>
+                        <ul class="text-sm text-rose-800 list-disc ml-5 space-y-1">
+                            <li>Feeling brave? Share your recording to the <strong>Class Workspace Padlet</strong>.</li>
+                            <li>View your classmates' pitches and leave a supportive comment or a "Like".</li>
+                            <li>See how different styles change the vibe of the pitch.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <p class="text-xs italic text-rose-700 border-t border-rose-200 pt-3">Tip: If it feels robotic, change the words! Don't use "industry jargon" if you wouldn't say it in a coffee shop.</p>
+            </div>
+
+            <div class="bg-rose-50 border-l-4 border-rose-500 p-4 rounded-r-xl flex items-start gap-4">
+                <div class="text-2xl">📌</div>
+                <div>
+                    <h4 class="font-bold text-rose-900">Padlet Mission</h4>
+                    <p class="text-sm text-rose-800">Upload your final pitch script. If you've completed the challenge, attach your **video or audio recording**. Decide if you want to keep it private for self-review or share it with the class!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROGRESS TRACKER -->
+        <section class="bg-slate-900 rounded-2xl p-8 text-white">
+            <h2 class="text-xl font-bold mb-6 text-center">✅ Workshop Completion Checklist</h2>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                <label class="flex items-center gap-3 p-4 bg-slate-800 rounded-xl cursor-pointer">
+                    <input type="checkbox" class="w-5 h-5 accent-amber-500">
+                    <span class="text-xs font-medium text-slate-300">Act 1: Structure</span>
+                </label>
+                <label class="flex items-center gap-3 p-4 bg-slate-800 rounded-xl cursor-pointer">
+                    <input type="checkbox" class="w-5 h-5 accent-blue-500">
+                    <span class="text-xs font-medium text-slate-300">Act 2: Niche</span>
+                </label>
+                <label class="flex items-center gap-3 p-4 bg-slate-800 rounded-xl cursor-pointer">
+                    <input type="checkbox" class="w-5 h-5 accent-emerald-500">
+                    <span class="text-xs font-medium text-slate-300">Act 2.1: Sub-Niche</span>
+                </label>
+                <label class="flex items-center gap-3 p-4 bg-slate-800 rounded-xl cursor-pointer">
+                    <input type="checkbox" class="w-5 h-5 accent-indigo-500">
+                    <span class="text-xs font-medium text-slate-300">Act 2.2: Naming</span>
+                </label>
+                <label class="flex items-center gap-3 p-4 bg-slate-800 rounded-xl cursor-pointer">
+                    <input type="checkbox" class="w-5 h-5 accent-purple-500">
+                    <span class="text-xs font-medium text-slate-300">Act 3: Research</span>
+                </label>
+                <label class="flex items-center gap-3 p-4 bg-slate-800 rounded-xl cursor-pointer">
+                    <input type="checkbox" class="w-5 h-5 accent-indigo-500">
+                    <span class="text-xs font-medium text-slate-300">Act 3.1: Development</span>
+                </label>
+                <label class="flex items-center gap-3 p-4 bg-slate-800 rounded-xl cursor-pointer">
+                    <input type="checkbox" class="w-5 h-5 accent-rose-500">
+                    <span class="text-xs font-medium text-slate-300">Act 4: Pitch</span>
+                </label>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Custom Toast -->
+    <div id="toast" class="fixed bottom-10 left-1/2 -translate-x-1/2 bg-slate-800 text-white px-6 py-3 rounded-full text-sm font-medium shadow-2xl opacity-0 transition-opacity pointer-events-none">
+        Copied to clipboard! 🚀
+    </div>
+
+    <script>
+        function copyPrompt(elementId) {
+            const text = document.getElementById(elementId).innerText;
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            
+            const toast = document.getElementById('toast');
+            toast.style.opacity = '1';
+            setTimeout(() => { toast.style.opacity = '0'; }, 2000);
+        }
+
+        const inputs = document.querySelectorAll('.checkbox-custom, input[name="trait"]');
+        const nichePrompt = document.getElementById('niche-prompt');
+
+        function updatePrompt() {
+            const style = document.querySelector('input[name="style"]:checked')?.value || "[Select above]";
+            const client = document.querySelector('input[name="client"]:checked')?.value || "[Select above]";
+            const background = document.querySelector('input[name="back"]:checked')?.value || "[Select above]";
+            const traitsChecked = Array.from(document.querySelectorAll('input[name="trait"]:checked')).map(cb => cb.value);
+            const traitsStr = traitsChecked.length > 0 ? traitsChecked.join(", ") : "[Select above]";
+
+            nichePrompt.innerText = `I am a Personal Training student identifying my business niche.
+Here is my profile:
+- I love training: ${style}
+- I prefer working with: ${client}
+- My unique background is: ${background}
+- My coaching style/personality: ${traitsStr}
+
+Based on this, suggest 3 specific niches I could target. For each one, explain why it fits both my technical background and my personal character traits.`;
+        }
+
+        inputs.forEach(input => {
+            input.addEventListener('change', updatePrompt);
+        });
+    </script>
+</body>
+</html>
